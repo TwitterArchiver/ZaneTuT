@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2128411979207610828",
+    "created_at": "2026-12-03T08:52:14.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:52:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128411979207610828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1521128462689263617",
+          "start": 3,
+          "username": "Job83637782"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128411979207610828",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 259
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128035511696757174",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Job83637782: 好啦好啦不要闹了 你不是公狗不是紫薇棒不是炮机 你是我的小宝宝好不好 快点过去跪下把唧唧翘起来自己撸撸然后拍给我检查一下"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2128411979207610828",
+        "created_at": "2026-12-03T08:52:14.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:52:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128411979207610828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1521128462689263617",
+              "start": 3,
+              "username": "Job83637782"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128411979207610828",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 259
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128035511696757174",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Job83637782: 好啦好啦不要闹了 你不是公狗不是紫薇棒不是炮机 你是我的小宝宝好不好 快点过去跪下把唧唧翘起来自己撸撸然后拍给我检查一下"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1521128462689263617",
+        "conversation_id": "2128035511696757174",
+        "created_at": "2026-12-02T07:56:17.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:56:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128035511696757174"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128035511696757174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 465,
+          "impression_count": 227554,
+          "like_count": 5227,
+          "quote_count": 35,
+          "reply_count": 38,
+          "retweet_count": 259
+        },
+        "reply_settings": "everyone",
+        "text": "好啦好啦不要闹了 你不是公狗不是紫薇棒不是炮机 你是我的小宝宝好不好 快点过去跪下把唧唧翘起来自己撸撸然后拍给我检查一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128411979207610828",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9338,
+          "following_count": 261,
+          "like_count": 6968,
+          "listed_count": 7,
+          "media_count": 29,
+          "tweet_count": 2869
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-02T14:04:33.000Z",
+        "description": "我发着玩的。厌蠢。",
+        "id": "1521128462689263617",
+        "is_identity_verified": false,
+        "location": "Milan, Lombardy",
+        "most_recent_tweet_id": "2128035511696757174",
+        "name": "Job",
+        "pinned_tweet_id": "2102231431049359674",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072536282367172608/MnSvOx3j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1892,
+          "following_count": 108,
+          "like_count": 1844,
+          "listed_count": 4,
+          "media_count": 15,
+          "tweet_count": 242
+        },
+        "url": "",
+        "username": "Job83637782",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2113116640187760879",
+    "created_at": "2026-10-22T03:54:01.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:54:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113116640187760879"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1493919606909681666",
+          "start": 3,
+          "username": "Emmyluv2471"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113116640187760879",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 163
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112762125483683861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Emmyluv2471: 谁懂…我的xp就是被操的受不了了然后还拉着我的脚腕把我拽回去继续 一边哄我一边操我。。。然后还打我屁股说我不乖啊啊啊啊啊啊啊到底谁懂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2113116640187760879",
+        "created_at": "2026-10-22T03:54:01.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:54:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113116640187760879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1493919606909681666",
+              "start": 3,
+              "username": "Emmyluv2471"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113116640187760879",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 163
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112762125483683861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Emmyluv2471: 谁懂…我的xp就是被操的受不了了然后还拉着我的脚腕把我拽回去继续 一边哄我一边操我。。。然后还打我屁股说我不乖啊啊啊啊啊啊啊到底谁懂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493919606909681666",
+        "conversation_id": "2112762125483683861",
+        "created_at": "2026-10-21T04:25:18.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112762125483683861"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112762125483683861",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 40089,
+          "like_count": 1945,
+          "quote_count": 9,
+          "reply_count": 95,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "谁懂…我的xp就是被操的受不了了然后还拉着我的脚腕把我拽回去继续 一边哄我一边操我。。。然后还打我屁股说我不乖啊啊啊啊啊啊啊到底谁懂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2113116640187760879",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8563,
+          "following_count": 248,
+          "like_count": 6170,
+          "listed_count": 5,
+          "media_count": 27,
+          "tweet_count": 2710
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-16T12:06:18.000Z",
+        "description": "不定时 上线偷窥😶‍🌫️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dsgghsdsd",
+                "end": 23,
+                "expanded_url": "http://t.me/dsgghsdsd",
+                "start": 0,
+                "url": "https://t.co/nhZeTpMR65"
+              }
+            ]
+          }
+        },
+        "id": "1493919606909681666",
+        "is_identity_verified": false,
+        "location": "附近👉",
+        "most_recent_tweet_id": "2112762125483683861",
+        "name": "纯女兔兔",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108813491419451392/mRRzZpPY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 94,
+          "like_count": 94,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 69
+        },
+        "url": "https://t.co/nhZeTpMR65",
+        "username": "Emmyluv2471",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

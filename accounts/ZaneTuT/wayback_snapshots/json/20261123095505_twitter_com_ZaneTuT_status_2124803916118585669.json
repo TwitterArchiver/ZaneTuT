@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2124799382776381599",
+    "created_at": "2026-11-23T09:55:05.000Z",
+    "display_text_range": [
+      9,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T10:55:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124803916118585669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1811438667581247494",
+          "start": 0,
+          "username": "YuntTuT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124803916118585669",
+    "in_reply_to_user_id": "1811438667581247494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124799382776381599",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuntTuT 操你妈的啊啊啊啊啊啊啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124799375557959680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzNxj8aoAA-Iea.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2124799382776381599",
+        "created_at": "2026-11-23T09:55:05.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124803916118585669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1811438667581247494",
+              "start": 0,
+              "username": "YuntTuT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124803916118585669",
+        "in_reply_to_user_id": "1811438667581247494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124799382776381599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuntTuT 操你妈的啊啊啊啊啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124799375557959680"
+          ]
+        },
+        "author_id": "1811438667581247494",
+        "conversation_id": "2124799382776381599",
+        "created_at": "2026-11-23T09:37:04.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:37:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124799382776381599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CZwnZ8o7jI",
+              "end": 33,
+              "expanded_url": "https://x.com/YuntTuT/status/2124799382776381599/photo/1",
+              "media_key": "3_2124799375557959680",
+              "start": 10,
+              "url": "https://t.co/CZwnZ8o7jI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124799382776381599",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124799375557959680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人昨天挨操了。。 https://t.co/CZwnZ8o7jI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2124803916118585669",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9226,
+          "following_count": 251,
+          "like_count": 6491,
+          "listed_count": 7,
+          "media_count": 25,
+          "tweet_count": 2813
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T16:33:47.000Z",
+        "description": "",
+        "id": "1811438667581247494",
+        "is_identity_verified": false,
+        "location": "Atlanta, GA",
+        "most_recent_tweet_id": "2124803577210364321",
+        "name": "云吞",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811438667581247494/1768391550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011406736687816704/qxjMsZi8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 7,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "YuntTuT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

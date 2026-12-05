@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119832199511830528"
+      ],
+      "media_source_tweet_id": [
+        "2119832307372597361"
+      ]
+    },
+    "author_id": "1997985969958699008",
+    "conversation_id": "2120072961466249503",
+    "created_at": "2026-11-10T08:35:57.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:35:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120072961466249503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2033330764172128256",
+          "start": 3,
+          "username": "senmaOvo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5umkyspc8M",
+          "end": 75,
+          "expanded_url": "https://x.com/senmaOvo/status/2119832307372597361/video/1",
+          "media_key": "13_2119832199511830528",
+          "start": 52,
+          "url": "https://t.co/5umkyspc8M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120072961466249503",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119832199511830528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119832307372597361",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @senmaOvo: 女主有没有爽不知道，我先高潮了\n到底是谁发明的指奸➕压小腹➕抽出来扇b啊🥺 https://t.co/5umkyspc8M"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 145033,
+        "height": 720,
+        "media_key": "13_2119832199511830528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119832199511830528/img/sfCw-9v0OGX9pRLM.jpg",
+        "public_metrics": {
+          "view_count": 25872
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119832199511830528/vid/avc1/478x270/Yqcsvn1CiOJVNGsy.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119832199511830528/vid/avc1/638x360/3GH3KMiZfTpXlZ7i.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119832199511830528/vid/avc1/1278x720/FVrcFeY-7mpjxyzq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119832199511830528/pl/V44m4jh8hAvApqhT.m3u8"
+          }
+        ],
+        "width": 1278
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119832199511830528"
+          ],
+          "media_source_tweet_id": [
+            "2119832307372597361"
+          ]
+        },
+        "author_id": "1997985969958699008",
+        "conversation_id": "2120072961466249503",
+        "created_at": "2026-11-10T08:35:57.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:35:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120072961466249503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2033330764172128256",
+              "start": 3,
+              "username": "senmaOvo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5umkyspc8M",
+              "end": 75,
+              "expanded_url": "https://x.com/senmaOvo/status/2119832307372597361/video/1",
+              "media_key": "13_2119832199511830528",
+              "start": 52,
+              "url": "https://t.co/5umkyspc8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120072961466249503",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119832199511830528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119832307372597361",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @senmaOvo: 女主有没有爽不知道，我先高潮了\n到底是谁发明的指奸➕压小腹➕抽出来扇b啊🥺 https://t.co/5umkyspc8M"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119832199511830528"
+          ]
+        },
+        "author_id": "2033330764172128256",
+        "conversation_id": "2119832307372597361",
+        "created_at": "2026-11-09T16:39:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119832307372597361"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5umkyspc8M",
+              "end": 61,
+              "expanded_url": "https://x.com/senmaOvo/status/2119832307372597361/video/1",
+              "media_key": "13_2119832199511830528",
+              "start": 38,
+              "url": "https://t.co/5umkyspc8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119832307372597361",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119832199511830528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 715,
+          "impression_count": 36747,
+          "like_count": 1337,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 55
+        },
+        "reply_settings": "everyone",
+        "text": "女主有没有爽不知道，我先高潮了\n到底是谁发明的指奸➕压小腹➕抽出来扇b啊🥺 https://t.co/5umkyspc8M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2120072961466249503",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8928,
+          "following_count": 248,
+          "like_count": 6318,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2750
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T23:53:33.000Z",
+        "description": "🐱另一个puq✨大量🟡色内容｜不约｜不在国内｜不加微信｜产品合作请私信💗\nplus版 @Mangoo_Ly",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "Mangoo_Ly"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/senmaovo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/senmaovo",
+                "start": 0,
+                "url": "https://t.co/uaf0BZmJTv"
+              }
+            ]
+          }
+        },
+        "id": "2033330764172128256",
+        "is_identity_verified": false,
+        "location": "Europe",
+        "most_recent_tweet_id": "2119832307372597361",
+        "name": "苹什猫Ovo",
+        "pinned_tweet_id": "2051926438874337460",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033330764172128256/1788035070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108662985736478720/265Q_eWk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21322,
+          "following_count": 15,
+          "like_count": 1890,
+          "listed_count": 49,
+          "media_count": 104,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/uaf0BZmJTv",
+        "username": "senmaOvo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

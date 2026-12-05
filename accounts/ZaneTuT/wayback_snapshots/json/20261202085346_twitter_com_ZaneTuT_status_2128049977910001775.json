@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2110773293712293989",
+    "created_at": "2026-12-02T08:53:46.000Z",
+    "display_text_range": [
+      25,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T09:53:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128049977910001775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2046174758413246464",
+          "start": 0,
+          "username": "S1mpleman_1"
+        },
+        {
+          "end": 24,
+          "id": "2089060780910268416",
+          "start": 13,
+          "username": "bemycatwww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128049977910001775",
+    "in_reply_to_user_id": "2046174758413246464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110975724849099125",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@S1mpleman_1 @bemycatwww 我操我笑的都快死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2110773293712293989",
+        "created_at": "2026-12-02T08:53:46.000Z",
+        "display_text_range": [
+          25,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T09:53:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128049977910001775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2046174758413246464",
+              "start": 0,
+              "username": "S1mpleman_1"
+            },
+            {
+              "end": 24,
+              "id": "2089060780910268416",
+              "start": 13,
+              "username": "bemycatwww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128049977910001775",
+        "in_reply_to_user_id": "2046174758413246464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110975724849099125",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@S1mpleman_1 @bemycatwww 我操我笑的都快死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046174758413246464",
+        "conversation_id": "2110773293712293989",
+        "created_at": "2026-10-16T06:06:47.000Z",
+        "display_text_range": [
+          12,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:06:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110975724849099125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089060780910268416",
+              "start": 0,
+              "username": "bemycatwww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110975724849099125",
+        "in_reply_to_user_id": "2089060780910268416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9344,
+          "like_count": 125,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110773293712293989",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bemycatwww 这种傻逼帖子也能火这推流也是瞎了狗鸡巴眼了，能说出这种话发出这种表情包的祖上三代不跑出去卖个逼也是说不出来。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128049977910001775",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9340,
+          "following_count": 255,
+          "like_count": 6781,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2847
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T10:31:54.000Z",
+        "description": "How far is a light year?",
+        "id": "2046174758413246464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127585842583760991",
+        "name": "小橘",
+        "pinned_tweet_id": "2057356083795206264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046174758413246464/1776696771",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046175617503346688/VL4-glq8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 32,
+          "like_count": 456,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 269
+        },
+        "url": "",
+        "username": "S1mpleman_1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T18:45:26.000Z",
+        "description": "fu",
+        "id": "2089060780910268416",
+        "is_identity_verified": false,
+        "location": "🚪50",
+        "most_recent_tweet_id": "2127444737103970739",
+        "name": "天真",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089060780910268416/1793040546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104966135028555777/-bCWomAF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1771,
+          "following_count": 14,
+          "like_count": 413,
+          "listed_count": 3,
+          "media_count": 11,
+          "tweet_count": 147
+        },
+        "url": "",
+        "username": "bemycatwww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

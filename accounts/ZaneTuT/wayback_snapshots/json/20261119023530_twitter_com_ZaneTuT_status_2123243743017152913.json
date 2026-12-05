@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2123243743017152913",
+    "created_at": "2026-11-19T02:35:30.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:35:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123243743017152913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2090111841947320320",
+          "start": 3,
+          "username": "WanoYoruuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123243743017152913",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 142
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122353737658454506",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @WanoYoruuu: 同时满足哥哥老公爸爸小狗主人的男人真的存在于这个世界上吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2123243743017152913",
+        "created_at": "2026-11-19T02:35:30.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:35:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123243743017152913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090111841947320320",
+              "start": 3,
+              "username": "WanoYoruuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123243743017152913",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 142
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122353737658454506",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @WanoYoruuu: 同时满足哥哥老公爸爸小狗主人的男人真的存在于这个世界上吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090111841947320320",
+        "conversation_id": "2122353737658454506",
+        "created_at": "2026-11-16T15:38:57.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:38:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122353737658454506"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122353737658454506",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 52125,
+          "like_count": 1223,
+          "quote_count": 62,
+          "reply_count": 75,
+          "retweet_count": 142
+        },
+        "reply_settings": "everyone",
+        "text": "同时满足哥哥老公爸爸小狗主人的男人真的存在于这个世界上吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2123243743017152913",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9167,
+          "following_count": 250,
+          "like_count": 6372,
+          "listed_count": 8,
+          "media_count": 25,
+          "tweet_count": 2791
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T16:27:04.000Z",
+        "description": "小号：@Whotfiswano\n小小号：@Wanoyoruuuu\nig：https://t.co/3qErZZWqqm\nngl：https://t.co/9sypNegmqk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "Whotfiswano"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Wanoyoruuuu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "instagram.com/wanoyoru?igsi=…",
+                "end": 59,
+                "expanded_url": "https://www.instagram.com/wanoyoru?igsi=emc0dmZyYmNmdWc0&utm_source=qr",
+                "start": 36,
+                "url": "https://t.co/3qErZZWqqm"
+              },
+              {
+                "display_url": "ngl.link/wanoyoru",
+                "end": 87,
+                "expanded_url": "https://ngl.link/wanoyoru",
+                "start": 64,
+                "url": "https://t.co/9sypNegmqk"
+              }
+            ]
+          }
+        },
+        "id": "2090111841947320320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123211193930358858",
+        "name": "Wano",
+        "pinned_tweet_id": "2111466181106266505",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090113729774096384/zD8bvaDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2808,
+          "following_count": 156,
+          "like_count": 13317,
+          "listed_count": 2,
+          "media_count": 268,
+          "tweet_count": 4864
+        },
+        "url": "",
+        "username": "WanoYoruuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

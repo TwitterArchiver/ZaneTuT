@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2121293975319674958",
+    "created_at": "2026-11-13T17:27:50.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T18:27:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121293975319674958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2001888968431034368",
+          "start": 3,
+          "username": "ChapulinCh76850"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121293975319674958",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 336
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121047054596411460",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ChapulinCh76850: unas ganas d coger y drogarme al mismo tiempo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2121293975319674958",
+        "created_at": "2026-11-13T17:27:50.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:27:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121293975319674958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2001888968431034368",
+              "start": 3,
+              "username": "ChapulinCh76850"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121293975319674958",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 336
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121047054596411460",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ChapulinCh76850: unas ganas d coger y drogarme al mismo tiempo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001888968431034368",
+        "conversation_id": "2121047054596411460",
+        "created_at": "2026-11-13T01:06:39.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:06:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121047054596411460"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121047054596411460",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 74783,
+          "like_count": 1656,
+          "quote_count": 15,
+          "reply_count": 31,
+          "retweet_count": 336
+        },
+        "reply_settings": "everyone",
+        "text": "unas ganas d coger y drogarme al mismo tiempo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2121293975319674958",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2121147627681075322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9129,
+          "following_count": 252,
+          "like_count": 6342,
+          "listed_count": 8,
+          "media_count": 25,
+          "tweet_count": 2768
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-19T05:35:38.000Z",
+        "description": "✿\n\n𝐄𝐧𝐣𝐚𝐦𝐛𝐫𝐞 𝐞𝐬𝐜𝐮𝐜𝐡𝐚 𝐜𝐞𝐫𝐭𝐢𝐟𝐢𝐜𝐚𝐝𝐨",
+        "id": "2001888968431034368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121126824973332697",
+        "name": "solrmi",
+        "pinned_tweet_id": "2118990318938857647",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001888968431034368/1789345616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118969735802941440/SauR7V8K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 31,
+          "like_count": 5351,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 1173
+        },
+        "url": "",
+        "username": "ChapulinCh76850",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

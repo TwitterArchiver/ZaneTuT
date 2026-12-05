@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2113118414076338347",
+    "created_at": "2026-10-22T04:01:04.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T05:01:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113118414076338347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1922711998632255488",
+          "start": 3,
+          "username": "Apex_ing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113118414076338347",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112538844231025008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Apex_ing: 有的人你那个鸡巴小到操别人一个月别人还是处女我说实话。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2113118414076338347",
+        "created_at": "2026-10-22T04:01:04.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T05:01:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113118414076338347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1922711998632255488",
+              "start": 3,
+              "username": "Apex_ing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113118414076338347",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112538844231025008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Apex_ing: 有的人你那个鸡巴小到操别人一个月别人还是处女我说实话。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1922711998632255488",
+        "conversation_id": "2112538844231025008",
+        "created_at": "2026-10-20T13:38:04.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:38:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112538844231025008"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112538844231025008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 70572,
+          "like_count": 1480,
+          "quote_count": 11,
+          "reply_count": 136,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "有的人你那个鸡巴小到操别人一个月别人还是处女我说实话。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2113118414076338347",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8563,
+          "following_count": 248,
+          "like_count": 6177,
+          "listed_count": 5,
+          "media_count": 27,
+          "tweet_count": 2713
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-14T17:54:17.000Z",
+        "description": "在日本留学中……不是同😭",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/enzhengking",
+                "end": 23,
+                "expanded_url": "https://ngl.link/enzhengking",
+                "start": 0,
+                "url": "https://t.co/9RXcmzVfmU"
+              }
+            ]
+          }
+        },
+        "id": "1922711998632255488",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2112978437724164221",
+        "name": "xepa",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922711998632255488/1765994489",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078926550360330240/p_snLo_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7459,
+          "following_count": 283,
+          "like_count": 4130,
+          "listed_count": 38,
+          "media_count": 58,
+          "tweet_count": 1007
+        },
+        "url": "https://t.co/9RXcmzVfmU",
+        "username": "Apex_ing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

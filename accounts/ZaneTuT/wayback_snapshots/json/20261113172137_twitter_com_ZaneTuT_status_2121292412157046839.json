@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2121227129954410668",
+    "created_at": "2026-11-13T17:21:37.000Z",
+    "display_text_range": [
+      13,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T18:21:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121292412157046839"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1923244213216608257",
+          "start": 0,
+          "username": "udgsima_cnm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121292412157046839",
+    "in_reply_to_user_id": "1923244213216608257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121227129954410668",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@udgsima_cnm 我的社交方式是网易云一起听。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2121227129954410668",
+        "created_at": "2026-11-13T17:21:37.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:21:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121292412157046839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1923244213216608257",
+              "start": 0,
+              "username": "udgsima_cnm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121292412157046839",
+        "in_reply_to_user_id": "1923244213216608257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121227129954410668",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@udgsima_cnm 我的社交方式是网易云一起听。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1923244213216608257",
+        "conversation_id": "2121227129954410668",
+        "created_at": "2026-11-13T13:02:12.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:02:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121227129954410668"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121227129954410668",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 197,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在推特找对象和在网易云一起听随机匹配找对象哪个更靠谱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2121292412157046839",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2121147627681075322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9129,
+          "following_count": 252,
+          "like_count": 6335,
+          "listed_count": 8,
+          "media_count": 25,
+          "tweet_count": 2765
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T05:08:59.000Z",
+        "description": "Telegram：emilychen48943\n📮：udgsimacnm@proton.me\n商务：@realudgsima_cnm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 50,
+                "username": "realudgsima_cnm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "udgsimacnm.com",
+                "end": 23,
+                "expanded_url": "http://www.udgsimacnm.com",
+                "start": 0,
+                "url": "https://t.co/Xn9ReH4LVJ"
+              }
+            ]
+          }
+        },
+        "id": "1923244213216608257",
+        "is_identity_verified": false,
+        "location": "Marie Byrd Land，Antarctica",
+        "most_recent_tweet_id": "2121227129954410668",
+        "name": "udgsima_cnm",
+        "pinned_tweet_id": "2120069867252650478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923244213216608257/1794199523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106610422828920833/YlEmqFMQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 871,
+          "following_count": 22,
+          "like_count": 253,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 106
+        },
+        "url": "https://t.co/Xn9ReH4LVJ",
+        "username": "udgsima_cnm",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

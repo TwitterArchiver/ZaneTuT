@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2125787194992542014",
+    "created_at": "2026-11-26T08:10:43.000Z",
+    "display_text_range": [
+      13,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T09:10:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125864814929121528"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1923244213216608257",
+          "start": 0,
+          "username": "udgsima_cnm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125864814929121528",
+    "in_reply_to_user_id": "1923244213216608257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125787194992542014",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@udgsima_cnm 啊啊宝贝这好像都是人机TuT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1141,
+        "media_key": "3_2125786857912872960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBP4mYXMAAritl.jpg",
+        "width": 929
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2125787194992542014",
+        "created_at": "2026-11-26T08:10:43.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125864814929121528"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1923244213216608257",
+              "start": 0,
+              "username": "udgsima_cnm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125864814929121528",
+        "in_reply_to_user_id": "1923244213216608257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125787194992542014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@udgsima_cnm 啊啊宝贝这好像都是人机TuT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125786857912872960"
+          ]
+        },
+        "author_id": "1923244213216608257",
+        "conversation_id": "2125787194992542014",
+        "created_at": "2026-11-26T03:02:17.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:02:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125787194992542014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vXUDLri4qQ",
+              "end": 71,
+              "expanded_url": "https://x.com/udgsima_cnm/status/2125787194992542014/photo/1",
+              "media_key": "3_2125786857912872960",
+              "start": 48,
+              "url": "https://t.co/vXUDLri4qQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125787194992542014",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125786857912872960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 141,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "1.和你\n\n2.贝贝李京泽和sasioverlxrd\n\n3.和马斯克本人\n\n4.who r u https://t.co/vXUDLri4qQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2125864814929121528",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9270,
+          "following_count": 253,
+          "like_count": 6517,
+          "listed_count": 7,
+          "media_count": 25,
+          "tweet_count": 2818
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T05:08:59.000Z",
+        "description": "📮：udgsimacnm@proton.me\n彼女：@loRikkaVe\n匿名消息：https://t.co/tN8TanV2Ky",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 26,
+                "username": "loRikkaVe"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/dgsimacnm/bit",
+                "end": 65,
+                "expanded_url": "http://ngl.link/dgsimacnm/bit",
+                "start": 42,
+                "url": "https://t.co/tN8TanV2Ky"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "udgsimacnm.com",
+                "end": 23,
+                "expanded_url": "http://www.udgsimacnm.com",
+                "start": 0,
+                "url": "https://t.co/Xn9ReH5jLh"
+              }
+            ]
+          }
+        },
+        "id": "1923244213216608257",
+        "is_identity_verified": false,
+        "location": "Pyongyang，North Korea",
+        "most_recent_tweet_id": "2125852691184386412",
+        "name": "udg马斯克",
+        "pinned_tweet_id": "2120069867252650478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923244213216608257/1794199523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106610422828920833/YlEmqFMQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 16,
+          "like_count": 327,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 109
+        },
+        "url": "https://t.co/Xn9ReH5jLh",
+        "username": "udgsima_cnm",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

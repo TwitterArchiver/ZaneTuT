@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2117848239710052723",
+    "created_at": "2026-11-04T05:15:42.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:15:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117848239710052723"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/binh64427555/s…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/binh64427555/status/2117503886818959597",
+          "start": 11,
+          "url": "https://t.co/OXdRYi2vMw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117848239710052723",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117503886818959597",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不明白我不明白…唉 https://t.co/OXdRYi2vMw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3402,
+        "media_key": "3_2117503862265511936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLiizDagAAZdR2.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2284,
+        "media_key": "3_2117503871123963905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLijUDbwAExMs5.jpg",
+        "width": 1208
+      },
+      {
+        "height": 1708,
+        "media_key": "3_2117503880208736258",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLij15aYAIKoQx.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2117848239710052723",
+        "created_at": "2026-11-04T05:15:42.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:15:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117848239710052723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/binh64427555/s…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/binh64427555/status/2117503886818959597",
+              "start": 11,
+              "url": "https://t.co/OXdRYi2vMw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117848239710052723",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117503886818959597",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不明白我不明白…唉 https://t.co/OXdRYi2vMw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117503862265511936",
+            "3_2117503871123963905",
+            "3_2117503880208736258"
+          ]
+        },
+        "author_id": "1596726307454259200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117503886818959597",
+        "created_at": "2026-11-03T06:27:22.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:27:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117503886818959597"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503862265511936",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            },
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503871123963905",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            },
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503880208736258",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117503886818959597",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117503862265511936"
+          },
+          {
+            "media_key": "3_2117503871123963905"
+          },
+          {
+            "media_key": "3_2117503880208736258"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1296,
+          "impression_count": 2286943,
+          "like_count": 6232,
+          "quote_count": 49,
+          "reply_count": 1052,
+          "retweet_count": 266
+        },
+        "reply_settings": "everyone",
+        "text": "最新的，大家可以看看，武汉大爆炸💥\n\n概率百分九十以上，太哈人了😱😱😱 https://t.co/SZ553366NO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2117848239710052723",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8958,
+          "following_count": 247,
+          "like_count": 6303,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2746
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T04:43:35.000Z",
+        "description": "尊重时间，尊重经营\n股票，Ai，网文，社群",
+        "id": "1596726307454259200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117846484532289645",
+        "name": "叶小天",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596726307454259200/1790676527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109182671066939392/23nMZrKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4179,
+          "following_count": 3733,
+          "like_count": 1749,
+          "listed_count": 3,
+          "media_count": 217,
+          "tweet_count": 1962
+        },
+        "url": "",
+        "username": "binh64427555",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

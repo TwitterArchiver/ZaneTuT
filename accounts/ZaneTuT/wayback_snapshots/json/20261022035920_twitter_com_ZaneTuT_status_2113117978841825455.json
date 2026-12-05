@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2113117978841825455",
+    "created_at": "2026-10-22T03:59:20.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:59:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113117978841825455"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1618290459050405888",
+          "start": 3,
+          "username": "guwi30374892"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113117978841825455",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 116
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112800624580681829",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guwi30374892: 你啥时候能改改一对人家有好感就打开12306看车票的毛病。。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2113117978841825455",
+        "created_at": "2026-10-22T03:59:20.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113117978841825455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1618290459050405888",
+              "start": 3,
+              "username": "guwi30374892"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113117978841825455",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 116
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112800624580681829",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guwi30374892: 你啥时候能改改一对人家有好感就打开12306看车票的毛病。。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1618290459050405888",
+        "conversation_id": "2112800624580681829",
+        "created_at": "2026-10-21T06:58:17.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:58:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112800624580681829"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112800624580681829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 98446,
+          "like_count": 1569,
+          "quote_count": 50,
+          "reply_count": 336,
+          "retweet_count": 116
+        },
+        "reply_settings": "everyone",
+        "text": "你啥时候能改改一对人家有好感就打开12306看车票的毛病。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2113117978841825455",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8563,
+          "following_count": 248,
+          "like_count": 6172,
+          "listed_count": 5,
+          "media_count": 27,
+          "tweet_count": 2712
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-25T16:51:53.000Z",
+        "description": "06｜双鱼｜infp｜当朋友圈发｜欢迎找我聊天互关\n发的东西乱七八糟抱歉了｜外胚型健身增肌中...\n匿名：https://t.co/smRbEYHyxZ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B0%8F%E5%B…",
+                "end": 76,
+                "expanded_url": "https://ngl.link/%E5%B0%8F%E5%B7%9D/clo",
+                "start": 53,
+                "url": "https://t.co/smRbEYHyxZ"
+              }
+            ]
+          }
+        },
+        "id": "1618290459050405888",
+        "is_identity_verified": false,
+        "location": "武汉",
+        "most_recent_tweet_id": "2113050198448746551",
+        "name": "小川",
+        "pinned_tweet_id": "2111492914551640383",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1618290459050405888/1674878078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058274218585022464/zd43hQrz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 451,
+          "following_count": 111,
+          "like_count": 2108,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 638
+        },
+        "url": "",
+        "username": "guwi30374892",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

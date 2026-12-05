@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119329293214126080"
+      ],
+      "media_source_tweet_id": [
+        "2119329385572622825"
+      ]
+    },
+    "author_id": "1997985969958699008",
+    "conversation_id": "2120070241980170267",
+    "created_at": "2026-11-10T08:25:09.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:25:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120070241980170267"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "148461531",
+          "start": 3,
+          "username": "zzboyo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lBMTI5Typq",
+          "end": 64,
+          "expanded_url": "https://x.com/zzboyo/status/2119329385572622825/video/1",
+          "media_key": "13_2119329293214126080",
+          "start": 41,
+          "url": "https://t.co/lBMTI5Typq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120070241980170267",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119329293214126080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 529
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119329385572622825",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zzboyo: 我几乎像是被强奸一样被……秒女真的好痛苦啊······· https://t.co/lBMTI5Typq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 101169,
+        "height": 720,
+        "media_key": "13_2119329293214126080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119329293214126080/img/ihrltpg2Kv9jMpyD.jpg",
+        "public_metrics": {
+          "view_count": 424110
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119329293214126080/vid/avc1/338x270/NXLDQWE14sEgKNfB.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119329293214126080/vid/avc1/452x360/2jnG5goxTeIo9W20.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119329293214126080/vid/avc1/904x720/qFk41wdzwhVXsPXv.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119329293214126080/pl/Z87zRO3Ri8_K5PQf.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 904
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119329293214126080"
+          ],
+          "media_source_tweet_id": [
+            "2119329385572622825"
+          ]
+        },
+        "author_id": "1997985969958699008",
+        "conversation_id": "2120070241980170267",
+        "created_at": "2026-11-10T08:25:09.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:25:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120070241980170267"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "148461531",
+              "start": 3,
+              "username": "zzboyo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lBMTI5Typq",
+              "end": 64,
+              "expanded_url": "https://x.com/zzboyo/status/2119329385572622825/video/1",
+              "media_key": "13_2119329293214126080",
+              "start": 41,
+              "url": "https://t.co/lBMTI5Typq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120070241980170267",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119329293214126080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 529
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119329385572622825",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zzboyo: 我几乎像是被强奸一样被……秒女真的好痛苦啊······· https://t.co/lBMTI5Typq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119329293214126080"
+          ]
+        },
+        "author_id": "148461531",
+        "conversation_id": "2119329385572622825",
+        "created_at": "2026-11-08T07:21:15.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:21:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119329385572622825"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lBMTI5Typq",
+              "end": 52,
+              "expanded_url": "https://x.com/zzboyo/status/2119329385572622825/video/1",
+              "media_key": "13_2119329293214126080",
+              "start": 29,
+              "url": "https://t.co/lBMTI5Typq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119329385572622825",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119329293214126080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5178,
+          "impression_count": 664343,
+          "like_count": 11405,
+          "quote_count": 7,
+          "reply_count": 473,
+          "retweet_count": 529
+        },
+        "reply_settings": "everyone",
+        "text": "我几乎像是被强奸一样被……秒女真的好痛苦啊······· https://t.co/lBMTI5Typq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2120070241980170267",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8928,
+          "following_count": 248,
+          "like_count": 6312,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2749
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-26T19:21:07.000Z",
+        "description": "97年，167微胖，未婚未孕+文学硕士。随便发，性格比较感性不接受反驳哈哈，盗图替我挡灾！",
+        "id": "148461531",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119806694930952620",
+        "name": "许美辣",
+        "pinned_tweet_id": "2116978403337478469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/148461531/1793285993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115820911945560064/WewoBmEr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3848,
+          "following_count": 164,
+          "like_count": 1086,
+          "listed_count": 103,
+          "media_count": 465,
+          "tweet_count": 2749
+        },
+        "url": "",
+        "username": "zzboyo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

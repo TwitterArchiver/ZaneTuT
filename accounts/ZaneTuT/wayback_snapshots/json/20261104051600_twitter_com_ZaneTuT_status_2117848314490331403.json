@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2117848314490331403",
+    "created_at": "2026-11-04T05:16:00.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:16:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117848314490331403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1972956299110592512",
+          "start": 3,
+          "username": "OuldCloud"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117848314490331403",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117301698326839533",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OuldCloud: 高潮后只要玩具在我的阴蒂上超过5秒我就死给你看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2117848314490331403",
+        "created_at": "2026-11-04T05:16:00.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117848314490331403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1972956299110592512",
+              "start": 3,
+              "username": "OuldCloud"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117848314490331403",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117301698326839533",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OuldCloud: 高潮后只要玩具在我的阴蒂上超过5秒我就死给你看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972956299110592512",
+        "conversation_id": "2117301698326839533",
+        "created_at": "2026-11-02T17:03:57.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T18:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117301698326839533"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117301698326839533",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 419254,
+          "like_count": 2948,
+          "quote_count": 10,
+          "reply_count": 243,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "高潮后只要玩具在我的阴蒂上超过5秒我就死给你看"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2117848314490331403",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8958,
+          "following_count": 247,
+          "like_count": 6304,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2747
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-30T09:27:02.000Z",
+        "description": "呃",
+        "id": "1972956299110592512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117301698326839533",
+        "name": "在下猫猫雨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972956299110592512/1773361254",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032250458606354435/qD87vdvU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 27,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 115
+        },
+        "url": "",
+        "username": "OuldCloud",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2103413065526174178",
+    "created_at": "2026-12-03T10:38:09.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T11:38:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128438633661383027"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2092569479972851712",
+          "start": 0,
+          "username": "1mgoodboyv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128438633661383027",
+    "in_reply_to_user_id": "2092569479972851712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103413065526174178",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1mgoodboyv 其实我什么事都做不了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15666,
+        "height": 1080,
+        "media_key": "13_2103413043111837696",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103413043111837696/img/nde0kDlhl7te-aco.jpg",
+        "public_metrics": {
+          "view_count": 198
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103413043111837696/vid/avc1/974x720/vqmYqi3WFveg7dW6.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103413043111837696/vid/avc1/1462x1080/27fsmxfGBVL9IaO6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103413043111837696/vid/avc1/486x360/K601_DyF5NfxFtkL.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103413043111837696/vid/avc1/364x270/1e1tg_RtrMNVgG8d.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103413043111837696/pl/uC5Q7m3_iKYY6QC4.m3u8"
+          }
+        ],
+        "width": 1462
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2103413065526174178",
+        "created_at": "2026-12-03T10:38:09.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:38:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128438633661383027"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2092569479972851712",
+              "start": 0,
+              "username": "1mgoodboyv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128438633661383027",
+        "in_reply_to_user_id": "2092569479972851712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103413065526174178",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1mgoodboyv 其实我什么事都做不了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103413043111837696"
+          ]
+        },
+        "author_id": "2092569479972851712",
+        "conversation_id": "2103413065526174178",
+        "created_at": "2026-09-25T09:15:29.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T10:15:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103413065526174178"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gXEoZVLxbl",
+              "end": 33,
+              "expanded_url": "https://x.com/1mgoodboyv/status/2103413065526174178/video/1",
+              "media_key": "13_2103413043111837696",
+              "start": 10,
+              "url": "https://t.co/gXEoZVLxbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103413065526174178",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2103413043111837696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1035,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "包括爱你包括吃下药 https://t.co/gXEoZVLxbl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128438633661383027",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9340,
+          "following_count": 262,
+          "like_count": 6974,
+          "listed_count": 7,
+          "media_count": 29,
+          "tweet_count": 2870
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T11:08:22.000Z",
+        "description": "包括爱你包括吃下药",
+        "id": "2092569479972851712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128432254796050642",
+        "name": "把你弄到哭为止",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092569479972851712/1787884612",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125236770807910400/A4fL75K9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 183,
+          "like_count": 1810,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "1mgoodboyv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

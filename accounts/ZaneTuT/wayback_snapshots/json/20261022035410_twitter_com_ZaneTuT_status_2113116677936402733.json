@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2113116677936402733",
+    "created_at": "2026-10-22T03:54:10.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:54:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113116677936402733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1276195734623145984",
+          "start": 3,
+          "username": "strawberryuuuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113116677936402733",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112497200735584314",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @strawberryuuuu: 这个世界上竟然真的不存在同时拥有我的推特大小号、微信大小号、qq大小号、抖音、xhs、网易云、steam、手机号以及各个住址的人…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2113116677936402733",
+        "created_at": "2026-10-22T03:54:10.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:54:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113116677936402733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1276195734623145984",
+              "start": 3,
+              "username": "strawberryuuuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113116677936402733",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112497200735584314",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @strawberryuuuu: 这个世界上竟然真的不存在同时拥有我的推特大小号、微信大小号、qq大小号、抖音、xhs、网易云、steam、手机号以及各个住址的人…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1276195734623145984",
+        "conversation_id": "2112497200735584314",
+        "created_at": "2026-10-20T10:52:35.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112497200735584314"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112497200735584314",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 30745,
+          "like_count": 984,
+          "quote_count": 21,
+          "reply_count": 101,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "这个世界上竟然真的不存在同时拥有我的推特大小号、微信大小号、qq大小号、抖音、xhs、网易云、steam、手机号以及各个住址的人…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2113116677936402733",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8563,
+          "following_count": 248,
+          "like_count": 6170,
+          "listed_count": 5,
+          "media_count": 27,
+          "tweet_count": 2711
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-25T16:49:20.000Z",
+        "description": "柏拉图 | 颜控 声控 钱控 | 不卖不约不卡纯爱发 | 没有理未关注以及我不感兴趣的人的义务 | 提问箱💌→https://t.co/5NlUEza8IU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/stawberry84451",
+                "end": 78,
+                "expanded_url": "https://ngl.link/stawberry84451",
+                "start": 55,
+                "url": "https://t.co/5NlUEza8IU"
+              }
+            ]
+          }
+        },
+        "id": "1276195734623145984",
+        "is_identity_verified": false,
+        "location": "V只加熟悉的互关，你硬要加只有 888🚪纯绿无朋友圈不聊天",
+        "most_recent_tweet_id": "2113008334353957078",
+        "name": "Strawberry",
+        "pinned_tweet_id": "2069723525334831270",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1276195734623145984/1792602636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105097382526656512/z4sd9EI2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3721,
+          "following_count": 88,
+          "like_count": 7348,
+          "listed_count": 9,
+          "media_count": 351,
+          "tweet_count": 2773
+        },
+        "url": "",
+        "username": "strawberryuuuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2128362354282995918",
+    "created_at": "2026-12-03T05:35:02.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T06:35:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128362354282995918"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2030372162503053312",
+          "start": 3,
+          "username": "KeitoQwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128362354282995918",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128148554573058118",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KeitoQwQ: 我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2128362354282995918",
+        "created_at": "2026-12-03T05:35:02.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:35:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128362354282995918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2030372162503053312",
+              "start": 3,
+              "username": "KeitoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128362354282995918",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128148554573058118",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KeitoQwQ: 我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030372162503053312",
+        "conversation_id": "2128148554573058118",
+        "created_at": "2026-12-02T15:25:29.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:25:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128148554573058118"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128148554573058118",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 178782,
+          "like_count": 1270,
+          "quote_count": 7,
+          "reply_count": 41,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128362354282995918",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9338,
+          "following_count": 256,
+          "like_count": 6867,
+          "listed_count": 7,
+          "media_count": 31,
+          "tweet_count": 2867
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T19:59:15.000Z",
+        "description": "神秘的人…我就发发牢骚呀\n防走丢@li1yuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 16,
+                "username": "li1yuan"
+              }
+            ]
+          }
+        },
+        "id": "2030372162503053312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128164002274451940",
+        "name": "Keito",
+        "pinned_tweet_id": "2104230222652473716",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030372162503053312/1790538234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107173180842393600/8cl4iOLm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1843,
+          "following_count": 41,
+          "like_count": 2517,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 828
+        },
+        "url": "",
+        "username": "KeitoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

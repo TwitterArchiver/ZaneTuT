@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2120078076378022256",
+    "created_at": "2026-11-10T08:56:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:56:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120078076378022256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1420778848568942594",
+          "start": 3,
+          "username": "ilyes01747"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/htHLp",
+          "end": 139,
+          "start": 121,
+          "url": "https://t.co/htHLp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120078076378022256",
+    "lang": "th",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1442
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119425203801579851",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ilyes01747: เยกันอีกหลังจากทะเลาะกันอาทิตย์นึง ช่างน่าโมโหจริงๆ ยาที่รักษาการทะเลาะกันนี่ต้องเยกันถึงจะหายดีทันทีเลย https://t.co/htHLp…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 149815,
+        "height": 1280,
+        "media_key": "13_2118538395224018944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118538395224018944/img/BN5WgxdUtKcNFB7T.jpg",
+        "public_metrics": {
+          "view_count": 270420
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118538395224018944/vid/avc1/320x568/vzZ2h7MQML-K6bmx.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118538395224018944/vid/avc1/480x852/LGC3IKF3OFpDXMNt.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118538395224018944/vid/avc1/720x1280/rA-ojSLxT-wB3rYG.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118538395224018944/pl/4cS4MyrGAJ1kPjIm.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2120078076378022256",
+        "created_at": "2026-11-10T08:56:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:56:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120078076378022256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1420778848568942594",
+              "start": 3,
+              "username": "ilyes01747"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/htHLp",
+              "end": 139,
+              "start": 121,
+              "url": "https://t.co/htHLp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120078076378022256",
+        "lang": "th",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1442
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119425203801579851",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ilyes01747: เยกันอีกหลังจากทะเลาะกันอาทิตย์นึง ช่างน่าโมโหจริงๆ ยาที่รักษาการทะเลาะกันนี่ต้องเยกันถึงจะหายดีทันทีเลย https://t.co/htHLp…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118538395224018944"
+          ]
+        },
+        "author_id": "1420778848568942594",
+        "conversation_id": "2119425203801579851",
+        "created_at": "2026-11-08T13:42:00.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119425203801579851"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/htHLpI33wG",
+              "end": 128,
+              "expanded_url": "https://x.com/ilyes01747/status/2119425203801579851/video/1",
+              "media_key": "13_2118538395224018944",
+              "start": 105,
+              "url": "https://t.co/htHLpI33wG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119425203801579851",
+        "lang": "th",
+        "media_metadata": [
+          {
+            "media_key": "13_2118538395224018944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 6712,
+          "impression_count": 183645,
+          "like_count": 12257,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 1442
+        },
+        "reply_settings": "everyone",
+        "text": "เยกันอีกหลังจากทะเลาะกันอาทิตย์นึง ช่างน่าโมโหจริงๆ ยาที่รักษาการทะเลาะกันนี่ต้องเยกันถึงจะหายดีทันทีเลย https://t.co/htHLpI33wG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2120078076378022256",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8928,
+          "following_count": 248,
+          "like_count": 6323,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2752
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-29T16:10:59.000Z",
+        "description": "เข้ากลุ่มคลิปลับ คลิปหลุด 18+ \nฟรี ‼️ คลิกเลย 👇👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sclink.cc/k6rNV8",
+                "end": 23,
+                "expanded_url": "http://sclink.cc/k6rNV8",
+                "start": 0,
+                "url": "https://t.co/Tl5gGJz2X3"
+              }
+            ]
+          }
+        },
+        "id": "1420778848568942594",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119800929650397402",
+        "name": "คลิปหลุดทางบ้าน",
+        "pinned_tweet_id": "2117987480414670887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1420778848568942594/1792380121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996457150026297344/8_x_tT4J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11621,
+          "following_count": 12,
+          "like_count": 72,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 102
+        },
+        "url": "https://t.co/Tl5gGJz2X3",
+        "username": "ilyes01747",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

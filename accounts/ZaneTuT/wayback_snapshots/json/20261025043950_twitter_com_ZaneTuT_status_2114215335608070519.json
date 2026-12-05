@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2114215335608070519",
+    "created_at": "2026-10-25T04:39:50.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:39:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114215335608070519"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260856049197703177",
+          "start": 3,
+          "username": "Bright_Zzz9"
+        },
+        {
+          "end": 28,
+          "id": "2110607682625519616",
+          "start": 17,
+          "username": "yemanyouji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114215335608070519",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113238067817635852",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Bright_Zzz9: @yemanyouji 工资社保按哪一档交，要是最低一档再加上租房吃饭，那成本每个月不到两万人民币，两万就想包个7*24性奴，你是会过日子的…评论区擦亮眼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2114215335608070519",
+        "created_at": "2026-10-25T04:39:50.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:39:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114215335608070519"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260856049197703177",
+              "start": 3,
+              "username": "Bright_Zzz9"
+            },
+            {
+              "end": 28,
+              "id": "2110607682625519616",
+              "start": 17,
+              "username": "yemanyouji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114215335608070519",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113238067817635852",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Bright_Zzz9: @yemanyouji 工资社保按哪一档交，要是最低一档再加上租房吃饭，那成本每个月不到两万人民币，两万就想包个7*24性奴，你是会过日子的…评论区擦亮眼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1260856049197703177",
+        "conversation_id": "2112074944586895834",
+        "created_at": "2026-10-22T11:56:32.000Z",
+        "display_text_range": [
+          12,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:56:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113238067817635852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2110607682625519616",
+              "start": 0,
+              "username": "yemanyouji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113238067817635852",
+        "in_reply_to_user_id": "2110607682625519616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 275977,
+          "like_count": 2566,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112074944586895834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yemanyouji 工资社保按哪一档交，要是最低一档再加上租房吃饭，那成本每个月不到两万人民币，两万就想包个7*24性奴，你是会过日子的…评论区擦亮眼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2114215335608070519",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8805,
+          "following_count": 243,
+          "like_count": 6230,
+          "listed_count": 5,
+          "media_count": 29,
+          "tweet_count": 2734
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-14T08:54:57.000Z",
+        "description": "Dom | 记录性欲时刻 | 生活职场投资碎碎念|极简主义 |防丢@nian_shi35221",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 33,
+                "username": "nian_shi35221"
+              }
+            ]
+          }
+        },
+        "id": "1260856049197703177",
+        "is_identity_verified": false,
+        "location": "杭州",
+        "most_recent_tweet_id": "2114188254702711284",
+        "name": "布莱特的日记",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260856049197703177/1694763189",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105076128146997248/42JdqVh__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2527,
+          "following_count": 164,
+          "like_count": 6382,
+          "listed_count": 9,
+          "media_count": 442,
+          "tweet_count": 1958
+        },
+        "url": "",
+        "username": "Bright_Zzz9",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T05:50:43.000Z",
+        "description": "游戏人生，随缘蹲个圈养sub",
+        "id": "2110607682625519616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113986416095228235",
+        "name": "凉风",
+        "pinned_tweet_id": "2112074944586895834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110607682625519616/1792060253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110615411687673857/rajQ79L9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 452,
+          "following_count": 19,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 63
+        },
+        "url": "",
+        "username": "yemanyouji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

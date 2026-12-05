@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2114972083369529798",
+    "created_at": "2026-10-27T06:46:53.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T07:46:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114972083369529798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2069823875421196294",
+          "start": 3,
+          "username": "yyiimiao77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114972083369529798",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114419316196315231",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yyiimiao77: 他是个满分男 但是你看到了他的推特关注全是碎碎念博主"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2114972083369529798",
+        "created_at": "2026-10-27T06:46:53.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114972083369529798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2069823875421196294",
+              "start": 3,
+              "username": "yyiimiao77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114972083369529798",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114419316196315231",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yyiimiao77: 他是个满分男 但是你看到了他的推特关注全是碎碎念博主"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069823875421196294",
+        "conversation_id": "2114419316196315231",
+        "created_at": "2026-10-25T18:10:23.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:10:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114419316196315231"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114419316196315231",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 193428,
+          "like_count": 1317,
+          "quote_count": 31,
+          "reply_count": 251,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "他是个满分男 但是你看到了他的推特关注全是碎碎念博主"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2114972083369529798",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8855,
+          "following_count": 244,
+          "like_count": 6293,
+          "listed_count": 6,
+          "media_count": 28,
+          "tweet_count": 2746
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-24T16:44:39.000Z",
+        "description": "Switch",
+        "id": "2069823875421196294",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114950378802614747",
+        "name": "yiyi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069823875421196294/1782346109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107860242419810304/8YgosStM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 34,
+          "like_count": 1207,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "yyiimiao77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

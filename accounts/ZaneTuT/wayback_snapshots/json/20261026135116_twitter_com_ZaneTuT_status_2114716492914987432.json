@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2114716492914987432",
+    "created_at": "2026-10-26T13:51:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:51:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114716492914987432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2109139970636324864",
+          "start": 3,
+          "username": "kk9pxjpf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114716492914987432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114627179774607758",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kk9pxjpf: 我是母狗然后你就要收养我，我是婊子然后你就要溺爱我，我是卖逼的然后你就得嫖我，我是精神病然后你就要和我一起发疯，我是唐比你就得和我一起犯唐，我是烂货你也不许嫌弃我，我是网蛆你就要和我一起复制，我是魔怔逼你就得和我一起扣字，我原生家庭不好你就必须倾听，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2114716492914987432",
+        "created_at": "2026-10-26T13:51:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:51:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114716492914987432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2109139970636324864",
+              "start": 3,
+              "username": "kk9pxjpf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114716492914987432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114627179774607758",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kk9pxjpf: 我是母狗然后你就要收养我，我是婊子然后你就要溺爱我，我是卖逼的然后你就得嫖我，我是精神病然后你就要和我一起发疯，我是唐比你就得和我一起犯唐，我是烂货你也不许嫌弃我，我是网蛆你就要和我一起复制，我是魔怔逼你就得和我一起扣字，我原生家庭不好你就必须倾听，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109139970636324864",
+        "conversation_id": "2114627179774607758",
+        "created_at": "2026-10-26T07:56:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114627179774607758"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114627179774607758",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我是母狗然后你就要收养我，我是婊子然后你就要溺爱我，我是卖逼的然后你就得嫖我，我是精神病然后你就要和我一起发疯，我是唐比你就得和我一起犯唐，我是烂货你也不许嫌弃我，我是网蛆你就要和我一起复制，我是魔怔逼你就得和我一起扣字，我原生家庭不好你就必须倾听，我爱玩烂梗你就去多刷点抖音，我喜欢装逼你就马上附和我，我是个烂裤裆的你就得接盘，你要爱我知道吗"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 7347,
+          "like_count": 130,
+          "quote_count": 2,
+          "reply_count": 26,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "我是母狗然后你就要收养我，我是婊子然后你就要溺爱我，我是卖逼的然后你就得嫖我，我是精神病然后你就要和我一起发疯，我是唐比你就得和我一起犯唐，我是烂货你也不许嫌弃我，我是网蛆你就要和我一起复制，我是魔怔逼你就得和我一起扣字，我原生家庭不好你就必须倾听，我爱玩烂梗你就去多刷点抖音，我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2114716492914987432",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8858,
+          "following_count": 244,
+          "like_count": 6284,
+          "listed_count": 5,
+          "media_count": 28,
+          "tweet_count": 2743
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T04:34:08.000Z",
+        "description": "^_^",
+        "id": "2109139970636324864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114687325376844156",
+        "name": "口口犬",
+        "pinned_tweet_id": "2110451368771334194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109139970636324864/1792227071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109140912073039872/6zhFGnjC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 432,
+          "following_count": 32,
+          "like_count": 406,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "kk9pxjpf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

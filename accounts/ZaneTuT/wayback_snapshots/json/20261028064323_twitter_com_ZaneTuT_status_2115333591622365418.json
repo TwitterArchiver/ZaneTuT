@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2115333591622365418",
+    "created_at": "2026-10-28T06:43:23.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:43:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115333591622365418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2109873173005303808",
+          "start": 3,
+          "username": "wdkhhh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115333591622365418",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115147323215167670",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wdkhhh: 好想约炮的时候装纯，叫我说骚话我就是扭捏不说，然后被抓着头发扇脸，再拎着我头发把我拎过去疯狂操嘴，操了完嘴顺便对我脸吐一口口水，舔两下我耳朵，贴着我的耳朵说明白了吗，你就是这种母狗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2115333591622365418",
+        "created_at": "2026-10-28T06:43:23.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:43:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115333591622365418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2109873173005303808",
+              "start": 3,
+              "username": "wdkhhh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115333591622365418",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115147323215167670",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wdkhhh: 好想约炮的时候装纯，叫我说骚话我就是扭捏不说，然后被抓着头发扇脸，再拎着我头发把我拎过去疯狂操嘴，操了完嘴顺便对我脸吐一口口水，舔两下我耳朵，贴着我的耳朵说明白了吗，你就是这种母狗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109873173005303808",
+        "conversation_id": "2115147323215167670",
+        "created_at": "2026-10-27T18:23:14.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:23:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115147323215167670"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115147323215167670",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 9032,
+          "like_count": 167,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "好想约炮的时候装纯，叫我说骚话我就是扭捏不说，然后被抓着头发扇脸，再拎着我头发把我拎过去疯狂操嘴，操了完嘴顺便对我脸吐一口口水，舔两下我耳朵，贴着我的耳朵说明白了吗，你就是这种母狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2115333591622365418",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8881,
+          "following_count": 245,
+          "like_count": 6315,
+          "listed_count": 6,
+          "media_count": 28,
+          "tweet_count": 2737
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T05:08:53.000Z",
+        "description": "sw，无🚪，没有义务回复不感兴趣的人发来的消息，也没有义务为任何人解答问题",
+        "id": "2109873173005303808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115333079585689833",
+        "name": "失忆症",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113480558735159296/4_0D6LvH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1313,
+          "following_count": 0,
+          "like_count": 393,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 283
+        },
+        "url": "",
+        "username": "wdkhhh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

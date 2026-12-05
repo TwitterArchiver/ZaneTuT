@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2115122542214263153",
+    "created_at": "2026-10-27T16:44:45.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:44:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115122542214263153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2091253083829583872",
+          "start": 3,
+          "username": "Meowbab33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115122542214263153",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114672317192458339",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Meowbab33: 我的完美对象臆想就是：玩什么游戏都超级厉害，然后呢床下把我当公主一样宠爱，床上就把我当成玩具蹂躏，dirtytalk技能点满的那种，但是呢我偶尔要翻身做主人也得乖乖给我当狗，还要在我不想理他的时候自觉和他的好兄弟们（禁止出现任何女人）玩去，然后嘞跟…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2115122542214263153",
+        "created_at": "2026-10-27T16:44:45.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:44:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115122542214263153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2091253083829583872",
+              "start": 3,
+              "username": "Meowbab33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115122542214263153",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114672317192458339",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Meowbab33: 我的完美对象臆想就是：玩什么游戏都超级厉害，然后呢床下把我当公主一样宠爱，床上就把我当成玩具蹂躏，dirtytalk技能点满的那种，但是呢我偶尔要翻身做主人也得乖乖给我当狗，还要在我不想理他的时候自觉和他的好兄弟们（禁止出现任何女人）玩去，然后嘞跟…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091253083829583872",
+        "conversation_id": "2114672317192458339",
+        "created_at": "2026-10-26T10:55:43.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:55:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114672317192458339"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114672317192458339",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 26047,
+          "like_count": 801,
+          "quote_count": 16,
+          "reply_count": 77,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "我的完美对象臆想就是：玩什么游戏都超级厉害，然后呢床下把我当公主一样宠爱，床上就把我当成玩具蹂躏，dirtytalk技能点满的那种，但是呢我偶尔要翻身做主人也得乖乖给我当狗，还要在我不想理他的时候自觉和他的好兄弟们（禁止出现任何女人）玩去，然后嘞跟我一起吃好多好吃的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2115122542214263153",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8864,
+          "following_count": 244,
+          "like_count": 6303,
+          "listed_count": 6,
+          "media_count": 28,
+          "tweet_count": 2734
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T19:57:08.000Z",
+        "description": "",
+        "id": "2091253083829583872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115121297458171976",
+        "name": "Meow",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091253083829583872/1792481018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091254734024011776/HUp5I2ot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 0,
+          "like_count": 41,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "Meowbab33",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

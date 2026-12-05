@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2128363344256200839",
+    "created_at": "2026-12-03T05:38:59.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T06:38:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128363344256200839"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2120879486732500993",
+          "start": 3,
+          "username": "Vvv12260"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128363344256200839",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 140
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128130466150789138",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Vvv12260: 视奸一个人最爽的地方就是发现对方有比自己更亲密的人之后那种钝感的痛和极力压抑住的极端心理。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2128363344256200839",
+        "created_at": "2026-12-03T05:38:59.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128363344256200839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2120879486732500993",
+              "start": 3,
+              "username": "Vvv12260"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128363344256200839",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 140
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128130466150789138",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Vvv12260: 视奸一个人最爽的地方就是发现对方有比自己更亲密的人之后那种钝感的痛和极力压抑住的极端心理。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120879486732500993",
+        "conversation_id": "2128130466150789138",
+        "created_at": "2026-12-02T14:13:36.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128130466150789138"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128130466150789138",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 33610,
+          "like_count": 1091,
+          "quote_count": 24,
+          "reply_count": 43,
+          "retweet_count": 140
+        },
+        "reply_settings": "everyone",
+        "text": "视奸一个人最爽的地方就是发现对方有比自己更亲密的人之后那种钝感的痛和极力压抑住的极端心理。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128363344256200839",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9338,
+          "following_count": 256,
+          "like_count": 6877,
+          "listed_count": 7,
+          "media_count": 31,
+          "tweet_count": 2868
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-12T14:02:52.000Z",
+        "description": "人和人有过一瞬间就够了。",
+        "id": "2120879486732500993",
+        "is_identity_verified": false,
+        "location": "西雅图",
+        "most_recent_tweet_id": "2128349668065378785",
+        "name": "地下的星星",
+        "pinned_tweet_id": "2128130466150789138",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120879486732500993/1794499861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120881648317403136/GGAEvdWm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 22,
+          "like_count": 327,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 136
+        },
+        "url": "",
+        "username": "Vvv12260",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

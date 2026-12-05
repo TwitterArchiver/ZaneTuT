@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2128134671557186020",
+    "created_at": "2026-12-02T14:30:19.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T15:30:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128134671557186020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2100982288456826882",
+          "start": 3,
+          "username": "kittenpoems"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128134671557186020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127965495299297726",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kittenpoems: 因为是推上认识的 且看过我主页全部内容 所以他对我的xp了如指掌 打桩的同时言语刺激 爽得我忍不住叫爸爸 然后他就笑得很骚很帅啊 一只手掐脖 另一只手重重地扇脸 下面也没停继续操 我真体会到了什么叫坏男孩带你上天堂🪽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2128134671557186020",
+        "created_at": "2026-12-02T14:30:19.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128134671557186020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2100982288456826882",
+              "start": 3,
+              "username": "kittenpoems"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128134671557186020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127965495299297726",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kittenpoems: 因为是推上认识的 且看过我主页全部内容 所以他对我的xp了如指掌 打桩的同时言语刺激 爽得我忍不住叫爸爸 然后他就笑得很骚很帅啊 一只手掐脖 另一只手重重地扇脸 下面也没停继续操 我真体会到了什么叫坏男孩带你上天堂🪽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100982288456826882",
+        "conversation_id": "2127965495299297726",
+        "created_at": "2026-12-02T03:18:04.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127965495299297726"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127965495299297726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 99,
+          "impression_count": 69570,
+          "like_count": 1402,
+          "quote_count": 11,
+          "reply_count": 36,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "因为是推上认识的 且看过我主页全部内容 所以他对我的xp了如指掌 打桩的同时言语刺激 爽得我忍不住叫爸爸 然后他就笑得很骚很帅啊 一只手掐脖 另一只手重重地扇脸 下面也没停继续操 我真体会到了什么叫坏男孩带你上天堂🪽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128134671557186020",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9339,
+          "following_count": 256,
+          "like_count": 6801,
+          "listed_count": 7,
+          "media_count": 29,
+          "tweet_count": 2856
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T16:17:16.000Z",
+        "description": "05 163 45｜sub m｜isfp｜🚪\n谢谢上天谢谢宇宙谢谢所有爱我支持我的宝宝萌 ᕱ⑅ᕱ",
+        "id": "2100982288456826882",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128123753330807280",
+        "name": "水问",
+        "pinned_tweet_id": "2109028005343637979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100982288456826882/1789748807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100983907177152512/tZf0LP0A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31946,
+          "following_count": 690,
+          "like_count": 5583,
+          "listed_count": 32,
+          "media_count": 27,
+          "tweet_count": 2418
+        },
+        "url": "",
+        "username": "kittenpoems",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

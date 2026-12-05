@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2122414481582231925",
+    "created_at": "2026-11-16T19:40:19.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T20:40:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122414481582231925"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2068344081697107968",
+          "start": 3,
+          "username": "Eirene003"
+        },
+        {
+          "end": 30,
+          "id": "2018252791060504576",
+          "start": 15,
+          "username": "tinabhj8qjneal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122414481582231925",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122274870247694514",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Eirene003: @tinabhj8qjneal 要命了，才知道飞机杯居然比b舒服，谈恋爱有多加一条，我老公必须没有用过飞机杯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2122414481582231925",
+        "created_at": "2026-11-16T19:40:19.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T20:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122414481582231925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2068344081697107968",
+              "start": 3,
+              "username": "Eirene003"
+            },
+            {
+              "end": 30,
+              "id": "2018252791060504576",
+              "start": 15,
+              "username": "tinabhj8qjneal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122414481582231925",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122274870247694514",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Eirene003: @tinabhj8qjneal 要命了，才知道飞机杯居然比b舒服，谈恋爱有多加一条，我老公必须没有用过飞机杯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068344081697107968",
+        "conversation_id": "2122158457319309523",
+        "created_at": "2026-11-16T10:25:33.000Z",
+        "display_text_range": [
+          16,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T11:25:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122274870247694514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2018252791060504576",
+              "start": 0,
+              "username": "tinabhj8qjneal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122274870247694514",
+        "in_reply_to_user_id": "2018252791060504576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 85291,
+          "like_count": 250,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122158457319309523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tinabhj8qjneal 要命了，才知道飞机杯居然比b舒服，谈恋爱有多加一条，我老公必须没有用过飞机杯"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2122414481582231925",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9151,
+          "following_count": 251,
+          "like_count": 6346,
+          "listed_count": 8,
+          "media_count": 26,
+          "tweet_count": 2774
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T14:45:20.000Z",
+        "description": "༶༶🍀⁺₊萌₊⁺🍀༶༶",
+        "id": "2068344081697107968",
+        "is_identity_verified": false,
+        "location": "萌萌",
+        "most_recent_tweet_id": "2122334038874878068",
+        "name": "萌猫猫",
+        "pinned_tweet_id": "2119439433149878678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068344081697107968/1792715727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113257268104040448/Qzjum6kt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 358,
+          "following_count": 29,
+          "like_count": 3159,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2350
+        },
+        "url": "",
+        "username": "Eirene003",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-02T09:19:21.000Z",
+        "description": "08在校   想找一个同城长期固友 #关注回私信",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 24,
+                "start": 18,
+                "tag": "关注回私信"
+              }
+            ]
+          }
+        },
+        "id": "2018252791060504576",
+        "is_identity_verified": false,
+        "location": "5.6km",
+        "most_recent_tweet_id": "2122229049586311488",
+        "name": "Jon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018252791060504576/1794582305",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121257999755018240/yGcKkZPF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 672,
+          "following_count": 21,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "tinabhj8qjneal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

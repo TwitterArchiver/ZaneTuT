@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2124012323249766691",
+    "created_at": "2026-11-21T05:29:34.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:29:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124012323249766691"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1553657769286254592",
+          "start": 3,
+          "username": "Kawaiin3n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124012323249766691",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123745666539176139",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kawaiin3n: 我踏马真的看不得东北人操逼 那个口音那么听的真的不阳痿吗 老子看那个高潮合集 看的我爽的要死 结果突然切到一个东北人在那哎妈呀吗 哎呦握草 听的我逼水到流 毫无性欲可言 拍视频带这种死妈口音的能去死不"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2124012323249766691",
+        "created_at": "2026-11-21T05:29:34.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:29:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124012323249766691"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1553657769286254592",
+              "start": 3,
+              "username": "Kawaiin3n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124012323249766691",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123745666539176139",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kawaiin3n: 我踏马真的看不得东北人操逼 那个口音那么听的真的不阳痿吗 老子看那个高潮合集 看的我爽的要死 结果突然切到一个东北人在那哎妈呀吗 哎呦握草 听的我逼水到流 毫无性欲可言 拍视频带这种死妈口音的能去死不"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1553657769286254592",
+        "conversation_id": "2123745666539176139",
+        "created_at": "2026-11-20T11:49:58.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123745666539176139"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123745666539176139",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 431449,
+          "like_count": 2935,
+          "quote_count": 20,
+          "reply_count": 191,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "我踏马真的看不得东北人操逼 那个口音那么听的真的不阳痿吗 老子看那个高潮合集 看的我爽的要死 结果突然切到一个东北人在那哎妈呀吗 哎呦握草 听的我逼水到流 毫无性欲可言 拍视频带这种死妈口音的能去死不"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2124012323249766691",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9209,
+          "following_count": 252,
+          "like_count": 6407,
+          "listed_count": 7,
+          "media_count": 25,
+          "tweet_count": 2797
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-31T08:24:27.000Z",
+        "description": "",
+        "id": "1553657769286254592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123949492764352570",
+        "name": "わんこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1553657769286254592/1795162032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123689410646425600/OEqhTEz5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 5,
+          "like_count": 208,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "Kawaiin3n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

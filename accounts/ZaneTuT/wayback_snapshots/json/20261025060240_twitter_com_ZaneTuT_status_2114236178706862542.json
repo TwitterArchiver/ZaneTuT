@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2114236178706862542",
+    "created_at": "2026-10-25T06:02:40.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T07:02:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114236178706862542"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "如遇双向问题 点击⬇️ https://t.me/xiaozai11_bot",
+          "display_url": "t.me/xiaoyubaby68",
+          "end": 74,
+          "expanded_url": "https://t.me/xiaoyubaby68",
+          "images": [
+            {
+              "height": 320,
+              "url": "https://pbs.twimg.com/news_img/2112128696178098176/Ppz5vFCl?format=jpg&name=orig",
+              "width": 320
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112128696178098176/Ppz5vFCl?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 51,
+          "status": 200,
+          "title": "崔雪儿",
+          "unwound_url": "https://t.me/xiaoyubaby68",
+          "url": "https://t.co/DcfW0rFPgx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114236178706862542",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "mentionedUsers",
+    "text": "推特老是被吞私信，先开通电报，想看更多福利照进入电报领取⬇️\n需要报暗号，不报暗号不回复。\n电报入口：https://t.co/DcfW0rFPgx\n暗号：X"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2114236178706862542",
+        "created_at": "2026-10-25T06:02:40.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:02:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114236178706862542"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "如遇双向问题 点击⬇️ https://t.me/xiaozai11_bot",
+              "display_url": "t.me/xiaoyubaby68",
+              "end": 74,
+              "expanded_url": "https://t.me/xiaoyubaby68",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2112128696178098176/Ppz5vFCl?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112128696178098176/Ppz5vFCl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 51,
+              "status": 200,
+              "title": "崔雪儿",
+              "unwound_url": "https://t.me/xiaoyubaby68",
+              "url": "https://t.co/DcfW0rFPgx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114236178706862542",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "推特老是被吞私信，先开通电报，想看更多福利照进入电报领取⬇️\n需要报暗号，不报暗号不回复。\n电报入口：https://t.co/DcfW0rFPgx\n暗号：X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2114236178706862542",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8806,
+          "following_count": 243,
+          "like_count": 6235,
+          "listed_count": 5,
+          "media_count": 29,
+          "tweet_count": 2735
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

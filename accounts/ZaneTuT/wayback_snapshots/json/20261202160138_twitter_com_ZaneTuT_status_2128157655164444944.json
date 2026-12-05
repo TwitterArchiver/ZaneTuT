@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2128157655164444944",
+    "created_at": "2026-12-02T16:01:38.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:01:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128157655164444944"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2115873644681293824",
+          "start": 3,
+          "username": "OnlyTrueHater"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128157655164444944",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4875
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127831394428535118",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OnlyTrueHater: If I block u and u find another way to contact me you’re getting another chance"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2128157655164444944",
+        "created_at": "2026-12-02T16:01:38.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:01:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128157655164444944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2115873644681293824",
+              "start": 3,
+              "username": "OnlyTrueHater"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128157655164444944",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4875
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127831394428535118",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OnlyTrueHater: If I block u and u find another way to contact me you’re getting another chance"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115873644681293824",
+        "conversation_id": "2127831394428535118",
+        "created_at": "2026-12-01T18:25:12.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:25:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127831394428535118"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127831394428535118",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 735,
+          "impression_count": 194068,
+          "like_count": 16063,
+          "quote_count": 317,
+          "reply_count": 62,
+          "retweet_count": 4875
+        },
+        "reply_settings": "everyone",
+        "text": "If I block u and u find another way to contact me you’re getting another chance"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2128157655164444944",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2025526742530863350",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9345,
+          "following_count": 256,
+          "like_count": 6823,
+          "listed_count": 8,
+          "media_count": 31,
+          "tweet_count": 2865
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-29T18:30:11.000Z",
+        "description": "only follow me if you’re willing to die for me",
+        "id": "2115873644681293824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128036907749949478",
+        "name": "Oth",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115873644681293824/1793299390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115878010981146624/Y3hxRGwl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 36,
+          "like_count": 855,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 636
+        },
+        "url": "",
+        "username": "OnlyTrueHater",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

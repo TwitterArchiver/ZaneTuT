@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2124675634706391074",
+    "created_at": "2026-11-23T01:25:20.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T02:25:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124675634706391074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2090777338694787073",
+          "start": 3,
+          "username": "Xixib0zc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124675634706391074",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 508
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124407659722051844",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xixib0zc: 被恨自己的人操是什么感觉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2124675634706391074",
+        "created_at": "2026-11-23T01:25:20.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T02:25:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124675634706391074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2090777338694787073",
+              "start": 3,
+              "username": "Xixib0zc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124675634706391074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 508
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124407659722051844",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xixib0zc: 被恨自己的人操是什么感觉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090777338694787073",
+        "conversation_id": "2124407659722051844",
+        "created_at": "2026-11-22T07:40:30.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:40:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124407659722051844"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124407659722051844",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1744,
+          "impression_count": 1271372,
+          "like_count": 9932,
+          "quote_count": 194,
+          "reply_count": 260,
+          "retweet_count": 508
+        },
+        "reply_settings": "everyone",
+        "text": "被恨自己的人操是什么感觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2124675634706391074",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9223,
+          "following_count": 251,
+          "like_count": 6467,
+          "listed_count": 7,
+          "media_count": 25,
+          "tweet_count": 2809
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:26:20.000Z",
+        "description": "",
+        "id": "2090777338694787073",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124451114544517630",
+        "name": "rec",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090777338694787073/1795224637",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115883805563117568/6oyRCWm0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 3,
+          "like_count": 124,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 84
+        },
+        "url": "",
+        "username": "Xixib0zc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

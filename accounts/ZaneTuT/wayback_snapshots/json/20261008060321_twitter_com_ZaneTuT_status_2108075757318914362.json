@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2108071845329256720",
+    "created_at": "2026-10-08T06:03:21.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T07:03:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108075757318914362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1923244213216608257",
+          "start": 0,
+          "username": "udgsima_cnm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108075757318914362",
+    "in_reply_to_user_id": "1923244213216608257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108071845329256720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@udgsima_cnm 我全家老小每天啥活也不干就等老马更新"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2108071827847413760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFgKIvagAA1IXm.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2108071827797164032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFgKIjbwAALfpP.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2108071827797098496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFgKIjawAAwS6e.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2108071827805458432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFgKIlaUAAtgM4.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2108071845329256720",
+        "created_at": "2026-10-08T06:03:21.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T07:03:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108075757318914362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1923244213216608257",
+              "start": 0,
+              "username": "udgsima_cnm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108075757318914362",
+        "in_reply_to_user_id": "1923244213216608257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108071845329256720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@udgsima_cnm 我全家老小每天啥活也不干就等老马更新"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108071827847413760",
+            "3_2108071827797164032",
+            "3_2108071827797098496",
+            "3_2108071827805458432"
+          ]
+        },
+        "author_id": "1923244213216608257",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291184917221535744",
+              "name": "Hip hop"
+            }
+          }
+        ],
+        "conversation_id": "2108071845329256720",
+        "created_at": "2026-10-08T05:47:48.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:47:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108071845329256720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/38mtz3iP1d",
+              "end": 42,
+              "expanded_url": "https://x.com/udgsima_cnm/status/2108071845329256720/photo/1",
+              "media_key": "3_2108071827847413760",
+              "start": 19,
+              "url": "https://t.co/38mtz3iP1d"
+            },
+            {
+              "display_url": "pic.x.com/38mtz3iP1d",
+              "end": 42,
+              "expanded_url": "https://x.com/udgsima_cnm/status/2108071845329256720/photo/1",
+              "media_key": "3_2108071827797164032",
+              "start": 19,
+              "url": "https://t.co/38mtz3iP1d"
+            },
+            {
+              "display_url": "pic.x.com/38mtz3iP1d",
+              "end": 42,
+              "expanded_url": "https://x.com/udgsima_cnm/status/2108071845329256720/photo/1",
+              "media_key": "3_2108071827797098496",
+              "start": 19,
+              "url": "https://t.co/38mtz3iP1d"
+            },
+            {
+              "display_url": "pic.x.com/38mtz3iP1d",
+              "end": 42,
+              "expanded_url": "https://x.com/udgsima_cnm/status/2108071845329256720/photo/1",
+              "media_key": "3_2108071827805458432",
+              "start": 19,
+              "url": "https://t.co/38mtz3iP1d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108071845329256720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108071827847413760"
+          },
+          {
+            "media_key": "3_2108071827797164032"
+          },
+          {
+            "media_key": "3_2108071827797098496"
+          },
+          {
+            "media_key": "3_2108071827805458432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "zeya和一些rapper的聊天记录 https://t.co/38mtz3iP1d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2108075757318914362",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2082733912485499321",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8567,
+          "following_count": 248,
+          "like_count": 6181,
+          "listed_count": 5,
+          "media_count": 27,
+          "tweet_count": 2698
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T05:08:59.000Z",
+        "description": "我就是脆上面的那个马斯克",
+        "id": "1923244213216608257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108071845329256720",
+        "name": "埃隆·马斯克",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923244213216608257/1791090050",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106610422828920833/YlEmqFMQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 3,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "udgsima_cnm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

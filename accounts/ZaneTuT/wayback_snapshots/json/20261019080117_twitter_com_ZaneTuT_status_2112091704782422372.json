@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2054531620699516928"
+      ],
+      "media_source_tweet_id": [
+        "2054531925034041754"
+      ]
+    },
+    "author_id": "1997985969958699008",
+    "conversation_id": "2112091704782422372",
+    "created_at": "2026-10-19T08:01:17.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T09:01:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112091704782422372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2038111458442321920",
+          "start": 3,
+          "username": "fromybrain"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/n7XNgnZXVp",
+          "end": 81,
+          "expanded_url": "https://x.com/xo_xo_kanozyo/status/2054531925034041754/video/1",
+          "media_key": "13_2054531620699516928",
+          "start": 58,
+          "url": "https://t.co/n7XNgnZXVp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112091704782422372",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2054531620699516928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 613
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111681145524125861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fromybrain: 这个男生前面喘的好骚和小狗一样\n后面就打桩 还会做一半爽爽的时候快速指奸然后继续做 https://t.co/n7XNgnZXVp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 312700,
+        "height": 1080,
+        "media_key": "13_2054531620699516928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2054531620699516928/img/CbNcKUhAoEx_LZ0W.jpg",
+        "public_metrics": {
+          "view_count": 3866876
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2054531620699516928/vid/avc1/1920x1080/b-TfgLEWkIb8bIDx.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2054531620699516928/vid/avc1/640x360/2nWNd7I7W6wlaDUq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2054531620699516928/vid/avc1/1280x720/W-rVUtkOWUsTOMRY.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2054531620699516928/vid/avc1/480x270/e4OzetTVP25Wa35A.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2054531620699516928/pl/pRnZH8_AV-iUKfQX.m3u8"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2054531620699516928"
+          ],
+          "media_source_tweet_id": [
+            "2054531925034041754"
+          ]
+        },
+        "author_id": "1997985969958699008",
+        "conversation_id": "2112091704782422372",
+        "created_at": "2026-10-19T08:01:17.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:01:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112091704782422372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2038111458442321920",
+              "start": 3,
+              "username": "fromybrain"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/n7XNgnZXVp",
+              "end": 81,
+              "expanded_url": "https://x.com/xo_xo_kanozyo/status/2054531925034041754/video/1",
+              "media_key": "13_2054531620699516928",
+              "start": 58,
+              "url": "https://t.co/n7XNgnZXVp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112091704782422372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2054531620699516928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 613
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111681145524125861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fromybrain: 这个男生前面喘的好骚和小狗一样\n后面就打桩 还会做一半爽爽的时候快速指奸然后继续做 https://t.co/n7XNgnZXVp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2054531620699516928"
+          ],
+          "media_source_tweet_id": [
+            "2054531925034041754"
+          ]
+        },
+        "author_id": "2038111458442321920",
+        "conversation_id": "2111681145524125861",
+        "created_at": "2026-10-18T04:49:52.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:49:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111681145524125861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n7XNgnZXVp",
+              "end": 65,
+              "expanded_url": "https://x.com/xo_xo_kanozyo/status/2054531925034041754/video/1",
+              "media_key": "13_2054531620699516928",
+              "start": 42,
+              "url": "https://t.co/n7XNgnZXVp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111681145524125861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2054531620699516928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 6421,
+          "impression_count": 103672,
+          "like_count": 12812,
+          "quote_count": 14,
+          "reply_count": 8,
+          "retweet_count": 613
+        },
+        "reply_settings": "everyone",
+        "text": "这个男生前面喘的好骚和小狗一样\n后面就打桩 还会做一半爽爽的时候快速指奸然后继续做 https://t.co/n7XNgnZXVp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2054531620699516928"
+          ]
+        },
+        "author_id": "1290225682174230529",
+        "conversation_id": "2054531925034041754",
+        "created_at": "2026-05-13T11:59:16.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-13T12:59:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2054531925034041754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2LljnD6CRm",
+              "end": 36,
+              "expanded_url": "https://x.com/xo_xo_kanozyo/status/2054531925034041754/video/1",
+              "media_key": "13_2054531620699516928",
+              "start": 13,
+              "url": "https://t.co/2LljnD6CRm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2054531925034041754",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2054531620699516928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 25571,
+          "impression_count": 3019433,
+          "like_count": 48472,
+          "quote_count": 65,
+          "reply_count": 1,
+          "retweet_count": 2714
+        },
+        "reply_settings": "following",
+        "text": "愛のある倍返しSEX…🫶 https://t.co/2LljnD6CRm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2112091704782422372",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2108100291157737698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8562,
+          "following_count": 248,
+          "like_count": 6165,
+          "listed_count": 5,
+          "media_count": 28,
+          "tweet_count": 2705
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-29T04:31:24.000Z",
+        "description": "性幻想和一些杂七杂八的。\n没有哥哥和老公。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/caisa28640",
+                "end": 23,
+                "expanded_url": "https://ngl.link/caisa28640",
+                "start": 0,
+                "url": "https://t.co/XrCKcibyIo"
+              }
+            ]
+          }
+        },
+        "id": "2038111458442321920",
+        "is_identity_verified": false,
+        "location": "📩匿名箱：",
+        "most_recent_tweet_id": "2112077697816092848",
+        "name": "Caisa",
+        "pinned_tweet_id": "2101687014668304876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038111458442321920/1774772567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066842505828835328/D4J6JqEz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13859,
+          "following_count": 117,
+          "like_count": 3066,
+          "listed_count": 13,
+          "media_count": 108,
+          "tweet_count": 1699
+        },
+        "url": "https://t.co/XrCKcibyIo",
+        "username": "fromybrain",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2127601093878407299",
+    "created_at": "2026-12-01T03:10:04.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:10:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127601093878407299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2126520392718417920",
+          "start": 3,
+          "username": "Xuyuuuyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127601093878407299",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 357
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126868314299519248",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xuyuuuyu: 做爱会掐脖子扇脸扇奶子把手放女生嘴里吮吸的男人是满分男"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2127601093878407299",
+        "created_at": "2026-12-01T03:10:04.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:10:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127601093878407299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2126520392718417920",
+              "start": 3,
+              "username": "Xuyuuuyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127601093878407299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 357
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126868314299519248",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xuyuuuyu: 做爱会掐脖子扇脸扇奶子把手放女生嘴里吮吸的男人是满分男"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126520392718417920",
+        "conversation_id": "2126868314299519248",
+        "created_at": "2026-11-29T02:38:16.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:38:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126868314299519248"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126868314299519248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 83262,
+          "like_count": 2885,
+          "quote_count": 22,
+          "reply_count": 38,
+          "retweet_count": 357
+        },
+        "reply_settings": "everyone",
+        "text": "做爱会掐脖子扇脸扇奶子把手放女生嘴里吮吸的男人是满分男"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2127601093878407299",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9339,
+          "following_count": 250,
+          "like_count": 6717,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2839
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T03:37:49.000Z",
+        "description": "07 黄色废料日记📔｜私信挑着回～",
+        "id": "2126520392718417920",
+        "is_identity_verified": false,
+        "location": "🚪",
+        "most_recent_tweet_id": "2127599512629998012",
+        "name": "Xuy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126520392718417920/1795837130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126521122330214400/nUnsQCjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 0,
+          "like_count": 20,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "Xuyuuuyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

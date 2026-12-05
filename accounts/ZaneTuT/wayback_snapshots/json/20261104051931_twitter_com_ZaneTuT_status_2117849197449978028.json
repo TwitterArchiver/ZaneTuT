@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1997985969958699008",
+    "conversation_id": "2117849197449978028",
+    "created_at": "2026-11-04T05:19:31.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:19:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117849197449978028"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhangjunlin202…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/zhangjunlin2026/status/2117575474482442456",
+          "start": 11,
+          "url": "https://t.co/aWK0b7yGJE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117849197449978028",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117575474482442456",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不行了这家给我乐的 https://t.co/aWK0b7yGJE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 81800,
+        "height": 1280,
+        "media_key": "13_2117575300125274112",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117575300125274112/img/Qz7MlzLGoFqsYO5-.jpg",
+        "public_metrics": {
+          "view_count": 16474
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117575300125274112/vid/avc1/320x568/WiXphiVHlMLJCi71.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117575300125274112/vid/avc1/480x852/9QL5ZvyqSoDxLfPR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117575300125274112/vid/avc1/720x1280/vX3lSvbnxwrQLuFR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117575300125274112/pl/t1axGYVut31xCErl.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2117849197449978028",
+        "created_at": "2026-11-04T05:19:31.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:19:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117849197449978028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhangjunlin202…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/zhangjunlin2026/status/2117575474482442456",
+              "start": 11,
+              "url": "https://t.co/aWK0b7yGJE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117849197449978028",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117575474482442456",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不行了这家给我乐的 https://t.co/aWK0b7yGJE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117575300125274112"
+          ]
+        },
+        "author_id": "2039958723179724800",
+        "conversation_id": "2117575474482442456",
+        "created_at": "2026-11-03T11:11:50.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:11:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117575474482442456"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 13,
+              "tag": "张钧麟"
+            },
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "直男"
+            },
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "粗口"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/c4g2BUKTzq",
+              "end": 49,
+              "expanded_url": "https://x.com/zhangjunlin2026/status/2117575474482442456/video/1",
+              "media_key": "13_2117575300125274112",
+              "start": 26,
+              "url": "https://t.co/c4g2BUKTzq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117575474482442456",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117575300125274112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 154,
+          "impression_count": 47679,
+          "like_count": 627,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "臭骚逼这么骂你你才爽是吗 #张钧麟 #直男 #粗口 https://t.co/c4g2BUKTzq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2117849197449978028",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2114236178706862542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8958,
+          "following_count": 247,
+          "like_count": 6304,
+          "listed_count": 7,
+          "media_count": 26,
+          "tweet_count": 2748
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T06:51:27.000Z",
+        "description": "所有平台，就视频号的傻逼最多！操你死妈的\n\n发誓本人 骗人死全家 推特其他号全是骗子\n🉑验证 🉑通话 🉑视频\n平台：抖音、小红书、推特 三个账号\n抖音：59121245185（搜索张钧麟）\n接定制 闲置 连线 视频\n🐧：2289912702",
+        "id": "2039958723179724800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117575474482442456",
+        "name": "张钧麟·（其他号均为骗子）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039958723179724800/1784616416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079457989115650048/quc1zOG4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4570,
+          "following_count": 0,
+          "like_count": 3,
+          "listed_count": 7,
+          "media_count": 22,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "zhangjunlin2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

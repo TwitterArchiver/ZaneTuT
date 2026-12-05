@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127616194723315712",
+        "3_2127616194693959680"
+      ]
+    },
+    "author_id": "1997985969958699008",
+    "conversation_id": "2127616205880226091",
+    "created_at": "2026-12-01T04:10:07.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T05:10:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127616205880226091"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ExEzEF45XC",
+          "end": 26,
+          "expanded_url": "https://x.com/ZaneTuT/status/2127616205880226091/photo/1",
+          "media_key": "3_2127616194723315712",
+          "start": 3,
+          "url": "https://t.co/ExEzEF45XC"
+        },
+        {
+          "display_url": "pic.x.com/ExEzEF45XC",
+          "end": 26,
+          "expanded_url": "https://x.com/ZaneTuT/status/2127616205880226091/photo/2",
+          "media_key": "3_2127616194693959680",
+          "start": 3,
+          "url": "https://t.co/ExEzEF45XC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127616205880226091",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127616194723315712"
+      },
+      {
+        "media_key": "3_2127616194693959680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "心情 https://t.co/ExEzEF45XC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127616194723315712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbPqBDaAAAnhyq.jpg",
+        "width": 1201
+      },
+      {
+        "height": 776,
+        "media_key": "3_2127616194693959680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbPqA8aEAAKJRl.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127616194723315712",
+            "3_2127616194693959680"
+          ]
+        },
+        "author_id": "1997985969958699008",
+        "conversation_id": "2127616205880226091",
+        "created_at": "2026-12-01T04:10:07.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T05:10:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127616205880226091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ExEzEF45XC",
+              "end": 26,
+              "expanded_url": "https://x.com/ZaneTuT/status/2127616205880226091/photo/1",
+              "media_key": "3_2127616194723315712",
+              "start": 3,
+              "url": "https://t.co/ExEzEF45XC"
+            },
+            {
+              "display_url": "pic.x.com/ExEzEF45XC",
+              "end": 26,
+              "expanded_url": "https://x.com/ZaneTuT/status/2127616205880226091/photo/2",
+              "media_key": "3_2127616194693959680",
+              "start": 3,
+              "url": "https://t.co/ExEzEF45XC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127616205880226091",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127616194723315712"
+          },
+          {
+            "media_key": "3_2127616194693959680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "心情 https://t.co/ExEzEF45XC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2127616205880226091",
+        "name": "你说我的爱像溃疡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9339,
+          "following_count": 250,
+          "like_count": 6747,
+          "listed_count": 7,
+          "media_count": 27,
+          "tweet_count": 2845
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
